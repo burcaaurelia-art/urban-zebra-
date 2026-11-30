@@ -1,5 +1,177 @@
 const blogPosts = [
   {
+    id: 20,
+    title: "Mărișel, în Țara Moților: între brumă, legende și noaptea Sfântului Andrei",
+    date: "30 Noiembrie 2026",
+    image: "/images/marisel-tara-motilor-coperta.webp",
+    excerpt:
+      "Un sat risipit pe culmile Apusenilor, crânguri moțești, corinzi arhaice și credințele nopții de Sfântul Andrei.",
+    content: `
+**Mărișel, în Țara Moților: între brumă, legende și noaptea Sfântului Andrei**
+
+**30 noiembrie 2026 • Descoperă România**
+
+Sunt locuri care nu au nevoie de decoruri spectaculoase pentru a spune o poveste. Le este suficient un drum care urcă printre brazi, o casă veche din lemn, câteva garduri acoperite de brumă și liniștea unei dimineți de sfârșit de noiembrie.
+
+Mărișel este unul dintre aceste locuri.
+
+Așezat pe un platou înalt din Munții Gilău, la aproximativ 50 de kilometri de Cluj-Napoca, satul pare construit din lumină, lemn și mult spațiu. Gospodăriile nu sunt îngrămădite, ci răsfirate pe culmi și de-a lungul drumurilor, la altitudini de aproximativ 1.150–1.250 de metri.
+
+În diminețile reci, bruma acoperă iarba și crengile, iar soarele schimbă pentru câteva ore tot peisajul într-o lume alb-aurie. Este cadrul perfect pentru poveștile Apusenilor și pentru una dintre cele mai misterioase nopți ale calendarului popular: **noaptea Sfântului Andrei**.
+
+<img src="/images/marisel-bruma-sat.webp" alt="Gospodării și drumuri acoperite de brumă la Mărișel" loading="lazy" />
+
+---
+
+**Mărișel, un colț al Țării Moților**
+
+Mărișelul nu este doar un sat din Munții Apuseni, ci și o parte a universului cultural al **Țării Moților**.
+
+Cercetările etnografice descriu Mărișel și Măguri-Răcătău ca pe un areal aparte, o prelungire a Țării Moților. La începutul secolului al XVIII-lea, familii de moți venite dinspre Albac, Scărișoara și Vidra s-au stabilit pe platourile înalte ale Munților Gilău, în căutarea pășunilor și a unei vieți mai libere.
+
+Noile așezări au luat forma unor **crânguri** – denumirea folosită în Țara Moților pentru cătunele mici și răsfirate. Ele s-au format prin deschiderea unor poieni între păduri, iar gospodăriile au rămas până astăzi depărtate unele de altele.
+
+Moții stabiliți aici au păstrat legătura cu satele de peste munte, dar și numeroase elemente ale identității lor: graiul, portul, muzica, obiceiurile de iarnă și felul în care comunitatea se aduna în jurul sărbătorilor.
+
+La Mărișel nu se spunea doar „colindă”, ci și **„corindă”**. Cetele de juni străbăteau crângurile însoțite, în diferite perioade, de fluier, cimpoi, ceteră sau taragot. Unele dintre cântecele păstrate aici vorbesc despre Soare, Lună, drumuri îndepărtate și personaje mitice, nu doar despre Nașterea Domnului.
+
+Aceste corinzi cu elemente laice și precreștine arată cât de vechi sunt unele tradiții ale locului. Ele nu demonstrează existența unui ritual de Sfântul Andrei specific doar Mărișelului, dar explică de ce poveștile despre lupi, semne și hotarul dintre lumea văzută și cea nevăzută s-au putut păstra atât de bine în imaginarul oamenilor de aici.
+
+---
+
+**Un sat risipit pe culmile muntelui**
+
+La Mărișel nu descoperi satul dintr-o singură privire. Îl găsești treptat, după fiecare curbă: o casă pe o coastă, o șură veche, o poartă din lemn, un drum care se pierde printre molizi.
+
+Această așezare răsfirată este una dintre trăsăturile satelor de munte din Apuseni. Distanțele dintre gospodării, iernile lungi și apropierea pădurii au influențat nu doar felul în care oamenii și-au construit casele, ci și poveștile pe care le-au transmis.
+
+Într-un asemenea loc, pădurea nu era doar peisaj. Era sursă de lemn și hrană, dar și hotarul unei lumi necunoscute, populate în imaginarul tradițional de animale sălbatice, duhuri și semne pe care oamenii încercau să le înțeleagă.
+
+<img src="/images/marisel-drum-brazi.webp" alt="Drum printre brazi la Mărișel" loading="lazy" />
+
+---
+
+**„Împărăția lui Zamolxe”, între nume și legendă**
+
+La sud de Mărișel se află Defileul Răcătăului, cunoscut local și sub numele de **„Împărăția lui Zamolxe”**.
+
+Denumirea trimite la universul mitic al dacilor și la Zamolxe, personaj asociat credințelor geto-dacice. Nu există însă suficiente dovezi pentru a transforma numele într-o certitudine arheologică despre existența unui sanctuar în zonă. Este mai corect să îl privim ca pe o **legendă locală și o denumire păstrată în memoria locului**.
+
+Relieful abrupt, pădurile dese, stâncile și apele repezi explică ușor de ce oamenii au văzut aici un ținut potrivit pentru povești despre o lume veche, ascunsă între munți.
+
+---
+
+**Sfântul Andrei și noaptea în care lupii se apropie de sate**
+
+Sursele consultate nu consemnează o legendă de Sfântul Andrei care să aparțină exclusiv Mărișelului. Există însă un bogat fond de credințe răspândite în satele românești, inclusiv în Transilvania, care capătă un înțeles aparte într-o așezare de munte.
+
+În calendarul popular, noaptea dintre **29 și 30 noiembrie** era considerată un prag între toamnă și iarnă. Era o noapte în care lumea cunoscută și cea nevăzută se apropiau, iar oamenii încercau să-și protejeze familia, animalele și gospodăria.
+
+Sfântul Andrei era asociat în credințele populare cu lupii. Se spunea că în această perioadă aceștia coboară de la munte, se adună în haite și se apropie de așezările oamenilor.
+
+Pentru locuitorii satelor montane, lupul nu era doar un personaj de poveste. Era o prezență reală, care putea amenința turmele și animalele din gospodărie. De aici au apărut numeroase interdicții și ritualuri menite să țină primejdia departe. În anumite zone, oamenii evitau chiar să rostească numele lupului, de teamă să nu îl cheme aproape.
+
+---
+
+**Usturoiul de la uși și ferestre**
+
+Cel mai cunoscut obicei al nopții de Sfântul Andrei era protejarea casei cu usturoi.
+
+Tocurile ușilor, ferestrele, porțile și intrările în grajduri erau însemnate cu usturoi, uneori în forma unei cruci. Gestul trebuia să apere gospodăria de strigoi, farmece și animale sălbatice.
+
+În spatele elementului fantastic se poate citi o grijă foarte concretă: protejarea casei și a animalelor într-un moment al anului în care nopțile deveneau mai lungi, frigul se instala, iar sălbăticiunile puteau coborî mai aproape de sat.
+
+În imaginarul tradițional, Sfântul Andrei nu era doar o sărbătoare religioasă. Era și un moment în care comunitatea își reafirma hotarele: aici este casa, aici este lumina, iar dincolo începe întunericul pădurii.
+
+---
+
+**Noaptea în care se deschide cerul**
+
+O altă credință spunea că, la miezul nopții de Sfântul Andrei, **cerul se deschide**, iar pentru o clipă oamenii pot înțelege lucruri care în restul anului le rămân ascunse.
+
+Fetele nemăritate încercau să-și afle ursitul, iar în unele case se puneau boabe de grâu la încolțit. Dacă grâul creștea des și verde până la Anul Nou, era considerat semn de sănătate și belșug.
+
+Nu știm câte dintre aceste practici au existat efectiv în fiecare gospodărie din Mărișel. Ele aparțin unui fond popular românesc mai larg și au circulat în forme diferite de la o regiune la alta.
+
+Dar, într-o noapte rece pe platoul Mărișelului, cu pădurea aproape și cu lumini puține între casele răsfirate, este ușor de înțeles cum s-au născut asemenea povești.
+
+---
+
+**Pelaghia Roșu: povestea adevărată care pare o legendă**
+
+Mărișelul nu păstrează doar legende, ci și istorii reale care au căpătat forța unor povești.
+
+Una dintre cele mai importante personalități locale este **Pelaghia Roșu**, învățătoare și participantă la Revoluția din 1848–1849 din Transilvania.
+
+Născută la Mărișel în anul 1800, Pelaghia Roșu a condus femeile satului într-un moment dificil al luptelor din munți. Fiul său, botezat Indrei sau Andrei, a devenit centurion în oastea lui Avram Iancu și a condus lăncierii români în a doua luptă de la Mărișel, alături de mama sa.
+
+Este important să nu confundăm coincidența numelui Andrei cu o legendă legată de sfânt. Povestea familiei Roșu este una istorică. Dar curajul Pelaghiei, transmis din generație în generație, arată cât de subțire poate deveni granița dintre istorie și legendă.
+
+Memoria acelor evenimente este păstrată și prin **Crucea lui Avram Iancu**, unul dintre locurile simbolice ale comunei.
+
+---
+
+**Colindele vechi ale Mărișelului**
+
+Legătura Mărișelului cu vechile credințe nu se oprește la poveștile despre pădure și la tradițiile Sfântului Andrei.
+
+Cercetările etnografice au documentat la Mărișel și în satul învecinat Măguri un repertoriu de **colinde laice și cu elemente precreștine**, păstrate aici până târziu.
+
+În sat se păstrează și obiceiul **Colindatului Junilor de la Mărișel – Conacul**. Ceata, tarostele, cântecele și întâlnirea comunității transformă sărbătorile de iarnă într-o experiență care depășește spectacolul folcloric.
+
+Sfântul Andrei deschide simbolic această perioadă. După noaptea lupilor și a semnelor începe timpul colindelor, al cetelor de juni și al pregătirilor pentru Crăciun.
+
+<img src="/images/marisel-partie-iarna.webp" alt="Peisaj de iarnă pe platoul Mărișelului" loading="lazy" />
+
+---
+
+**Ce merită descoperit la Mărișel**
+
+O vizită în zonă poate include:
+
+- **Muzeul Satului Mărișel**, unde sunt păstrate costume, unelte și obiecte vechi din gospodăriile localnicilor;
+- **Crucea lui Avram Iancu**, loc legat de memoria evenimentelor din 1848–1849;
+- **bustul Pelaghiei Roșu**;
+- **Țâcla Gavrii**, unul dintre punctele cunoscute ale zonei;
+- drumurile dintre gospodăriile risipite, care oferă poate cea mai autentică imagine a satului;
+- Defileul Răcătăului, asociat cu numele legendar de „Împărăția lui Zamolxe”.
+
+Iarna, condițiile de pe drum se pot schimba rapid. Este bine ca traseul și starea vremii să fie verificate înainte de plecare, iar mașina să fie echipată corespunzător sezonului.
+
+<img src="/images/marisel-urme-zapada.webp" alt="Urme în zăpadă la Mărișel" loading="lazy" />
+
+---
+
+**Mărișelul dintre două lumi**
+
+Poate că noaptea Sfântului Andrei nu mai este trăită astăzi cu toate temerile și ritualurile de odinioară.
+
+Ușile nu mai sunt neapărat însemnate cu usturoi, iar luminile caselor țin întunericul la distanță. Dar pădurea, bruma și liniștea au rămas.
+
+La Mărișel simți încă apropierea unei lumi în care oamenii priveau mai atent semnele naturii. O lume în care lupul era și primejdie, și ființă legendară, iar iarna nu începea doar odată cu prima zăpadă, ci într-o noapte despre care se spunea că poate deschide cerul.
+
+Mărișelul nu trebuie inventat pentru a părea misterios. Este suficient să ajungi aici într-o dimineață rece, să urmărești drumul printre gospodăriile albe de brumă și să asculți liniștea muntelui.
+
+Uneori, legenda începe exact acolo unde se termină asfaltul.
+
+---
+
+**Surse consultate**
+
+- [Primăria Mărișel – prezentarea generală a comunei](https://primariamarisel.ro/comuna-marisel/prezentare-generala/)
+- [Centrul de Cultură și Artă Tradiții Clujene – cercetări despre zona montană și crângurile Mărișelului](https://traditiiclujene.ro/cultura-traditionala-din-judetul-cluj-5/)
+- [Consiliul Județean Cluj – colindele arhaice și Colindatul Junilor de la Mărișel](https://cjcluj.ro/consiliul-judetean-cluj-ambasador-al-culturii-si-valorilor-romanesti-in-capitala-austriei/)
+- [Institutul Național al Patrimoniului – CIMEC, Dicționar etnografic român](https://cimec.ro/Etnografie/Antonescu-dictionar/Antonescu-Dictionar-etnografic-L-O.pdf)
+
+*Notă de documentare: nu am identificat o legendă de Sfântul Andrei atestată exclusiv în Mărișel. Credințele despre lupi, usturoi, protejarea gospodăriei și deschiderea cerului aparțin folclorului românesc mai larg și au avut variante regionale.*
+
+*Fotografii: arhiva personală Urban Zebra. Imaginea de copertă este o ilustrație generată digital, inspirată din fotografiile realizate la Mărișel.*
+
+**Urban Zebra • Idei și povești de călătorie**
+    `
+  },
+
+  {
     id: 19,
     title: "„Oscarurile turismului” 2026: cine a câștigat în Europa și ce urmează la marea finală",
     date: "19 Noiembrie 2026",

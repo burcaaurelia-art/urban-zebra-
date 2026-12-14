@@ -173,19 +173,19 @@ Uneori, legenda începe exact acolo unde se termină asfaltul.
 
   {
     id: 19,
-    title: "„Oscarurile turismului” 2026: cine a câștigat în Europa și ce urmează la marea finală",
+    title: "„Oscarurile turismului” 2026: câștigătorii din Europa și din lume",
     date: "19 Noiembrie 2026",
     image: "/images/oscarurile-turismului-europa-2026.webp",
     excerpt:
-      "Portugalia, Grecia, Turcia și Italia se numără printre marii câștigători europeni ai World Travel Awards 2026. Vezi hotelurile premiate și linkurile lor oficiale.",
+      "Algarve și Kotor au câștigat atât în Europa, cât și în lume. Vezi ce premii au luat Lisabona și Atena și ce hoteluri au fost premiate la World Travel Awards 2026.",
     content: `
-**„Oscarurile turismului” 2026: cine a câștigat în Europa și ce urmează la marea finală**
+**„Oscarurile turismului” 2026: câștigătorii din Europa și din lume**
 
-**19 noiembrie 2026 • Știri din turism**
+**19 noiembrie 2026 • Actualizat pe 14 decembrie 2026**
 
 World Travel Awards sunt numite frecvent, în mod informal, **„Oscarurile turismului”**. Competiția premiază anual destinații, hoteluri, resorturi, companii aeriene și alte nume importante ale industriei.
 
-Gala europeană din 2026 a avut loc pe **17 octombrie, la Kotor, în Muntenegru**, iar câștigătorii regionali au fost deja anunțați. Marea finală mondială este programată pentru **12 decembrie 2026, în Tanzania**.
+Gala europeană a avut loc pe **17 octombrie, la Kotor**, iar finala mondială s-a ținut pe **12 decembrie, în Serengeti, Tanzania**. Două destinații din lista europeană au câștigat din nou la finală, în aceleași categorii: Algarve și Kotor.
 
 ---
 
@@ -242,6 +242,21 @@ Teleferic Grand Hotel din Poiana Brașov s-a aflat printre nominalizările pentr
 
 ---
 
+**🌍 Ce s-a decis la finala mondială**
+
+Maldivele au primit premiul pentru destinația anului. Mai aproape de noi, **Algarve** a câștigat din nou la categoria destinațiilor de plajă, iar **Kotor** a luat și la nivel mondial premiul pentru destinație turistică emergentă.
+
+La city-break, rezultatele diferă: **Atena** a câștigat categoria europeană, iar **Lisabona** pe cea mondială. Atena a plecat și de la finală cu un premiu, însă la altă categorie: **destinație urbană culturală**.
+
+Dintre hotelurile și resorturile premiate la nivel mondial, merită notate două nume:
+
+- [Four Seasons Hotel Abu Dhabi at Al Maryah Island](https://www.fourseasons.com/abudhabi/), câștigător la categoria hotelurilor;
+- [Domes Lake Algarve, Autograph Collection](https://domesresorts.com/domeslakealgarve/), câștigător la categoria resorturilor pentru familii.
+
+Vezi palmaresul complet: [câștigătorii din Europa](https://www.worldtravelawards.com/winners/2026/europe) și [câștigătorii mondiali](https://www.worldtravelawards.com/winners/2026/world).
+
+---
+
 **🔎 Ce înseamnă aceste premii pentru turist?**
 
 Un premiu poate fi un punct bun de pornire atunci când cauți inspirație, dar nu înlocuiește verificarea ofertei concrete. World Travel Awards nu reprezintă un clasament științific și nici garanția că un hotel este potrivit pentru orice turist.
@@ -257,15 +272,6 @@ Un premiu poate fi un punct bun de pornire atunci când cauți inspirație, dar 
 
 Un resort premiat pentru lux poate să nu fie alegerea ideală pentru o familie cu copii mici, iar un hotel celebru poate să nu ofere plaja pe care ți-o imaginezi.
 
----
-
-**🌍 Ce urmează?**
-
-World Travel Awards Grand Final 2026 este programată pentru **12 decembrie, în Tanzania**. Atunci vor fi anunțați câștigătorii mondiali, iar proprietățile premiate în etapele regionale vor intra din nou în atenție.
-
-Vom reveni după gală cu rezultatele finale și cu o selecție a hotelurilor și destinațiilor care merită urmărite pentru vacanțele din 2027.
-
-👉 Lista completă și actualizările oficiale pot fi consultate pe [site-ul World Travel Awards](https://www.worldtravelawards.com/).
 
 *Premiile și serviciile hotelurilor pot fi actualizate. Verifică întotdeauna informațiile oficiale și condițiile exacte ale ofertei înainte de rezervare.*
 
